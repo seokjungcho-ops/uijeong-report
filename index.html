@@ -1,3 +1,6 @@
+---
+# 첫 화면입니다. 분기별 목록은 _reports 폴더의 파일로 자동으로 만들어집니다.
+---
 <!doctype html>
 <html lang="ko">
 <head>
@@ -5,144 +8,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>송재영 의정기록관 (제작 중)</title>
-<meta name="description" content="전북특별자치도의회 송재영 의원(전주 제5선거구) 2026년 3·4분기 의정활동 보고 — 현재 제작 중인 준비 페이지(공식 보고 아님)">
+<meta name="description" content="전북특별자치도의회 송재영 의원(전주 제5선거구) 분기별 의정활동 보고 — 현재 제작 중인 준비 페이지(공식 보고 아님)">
 <!-- 카카오톡 공유 미리보기: 공개 전 이미지·주소를 실제 값으로 교체 -->
 <meta property="og:title" content="송재영 의정기록관 (제작 중)">
-<meta property="og:description" content="주민의 목소리를 정책으로, 과정과 결과를 기록하겠습니다">
+<meta property="og:description" content="다음 세대를 준비하는 도의원이 되겠습니다 — 분기별 의정보고">
 <meta property="og:image" content="[공유 이미지 주소 — 1200x630]">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
-<style>
-:root{
-  --navy:#0B2A6B; --blue:#1D4ED8; --sky:#3B82F6; --pale:#EAF1FD; --pale2:#F5F8FE;
-  --ink:#16213A; --sub:#4A5873; --line:#D7E2F5; --white:#fff;
-  --accent:#F59E0B; /* 포인트 한 가지 */
-  --ok:#0E9F6E; --ing:#2563EB; --start:#8A94A8;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-  color:var(--ink);background:var(--white);font-size:17px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-.ph{background:#FFF4D6;color:#8A5A00;border-radius:4px;padding:0 4px;font-weight:600}
-.sample-bar{background:var(--accent);color:#3A2600;font-size:14px;text-align:center;padding:8px 16px;font-weight:600}
-
-/* 상단 메뉴 */
-nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding-top:12px;padding-bottom:12px;scrollbar-width:none}
-nav a{text-decoration:none;font-size:15px;color:var(--sub);font-weight:600}
-nav a:hover{color:var(--blue)}
-nav .name{color:var(--navy);font-weight:800;margin-right:6px}
-
-/* 1. 첫 화면 */
-.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--blue) 70%,var(--sky) 100%);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.07)}
-.hero .wrap{display:grid;gap:32px;position:relative;z-index:1}
-.badge{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600}
-.hero h1{font-size:34px;line-height:1.3;margin:16px 0 12px;font-weight:800;letter-spacing:-.02em}
-.hero .lead{font-size:19px;opacity:.95}
-.hero .meta{margin-top:14px;font-size:15px;opacity:.85}
-.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-block;text-decoration:none;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px}
-.btn.primary{background:#fff;color:var(--navy)}
-.btn.ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff}
-.photo{width:100%;max-width:300px;aspect-ratio:4/5;border-radius:20px;background:rgba(255,255,255,.12);border:2px dashed rgba(255,255,255,.45);display:flex;align-items:center;justify-content:center;text-align:center;font-size:15px;opacity:.9;justify-self:center}
-@media(min-width:760px){.hero .wrap{grid-template-columns:1.4fr 1fr;align-items:center}.hero h1{font-size:44px}}
-
-/* 공통 섹션 */
-section{padding:64px 0}
-section.alt{background:var(--pale2)}
-.eyebrow{color:var(--blue);font-weight:700;font-size:15px;letter-spacing:.04em}
-h2{font-size:28px;line-height:1.35;margin:6px 0 10px;color:var(--navy);letter-spacing:-.02em}
-.desc{color:var(--sub);margin-bottom:28px}
-
-/* 2. 숫자 카드 */
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
-.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 18px;text-align:center}
-.stat .num{font-size:44px;font-weight:800;color:var(--blue);line-height:1.1}
-.stat .num small{font-size:20px;margin-left:2px}
-.stat .lbl{font-weight:700;margin-top:6px}
-.stat a{display:block;font-size:13px;color:var(--sub);margin-top:6px}
-.note{font-size:14px;color:var(--sub);margin-top:14px}
-
-/* 3. 핵심 의제 */
-.flow{display:grid;gap:14px}
-@media(min-width:760px){.flow{grid-template-columns:repeat(3,1fr)}}
-.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;position:relative}
-.step .tag{display:inline-block;font-size:13px;font-weight:800;color:#fff;background:var(--blue);border-radius:6px;padding:2px 10px;margin-bottom:10px}
-.step:nth-child(1) .tag{background:var(--navy)}
-.step:nth-child(3) .tag{background:var(--sky)}
-.step h3{font-size:19px;margin-bottom:8px;color:var(--navy)}
-.step ul{padding-left:18px;color:var(--sub)}
-.quote{margin-top:22px;background:var(--navy);color:#fff;border-radius:16px;padding:24px 26px;font-size:19px;font-weight:600;line-height:1.6}
-.quote span{display:block;font-size:14px;font-weight:400;opacity:.8;margin-top:8px}
-
-/* 4. 우리 동네 */
-.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
-.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 18px;font:inherit;font-size:16px;font-weight:700;color:var(--sub);cursor:pointer}
-.tab[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
-.town{display:grid;gap:18px}
-@media(min-width:760px){.town{grid-template-columns:1fr 1.3fr}}
-.map{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
-.map svg{width:100%;height:auto;display:block}
-.issues{display:grid;gap:12px}
-.issue{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.issue .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.issue h4{font-size:17px;color:var(--navy)}
-.st{flex:none;font-size:13px;font-weight:800;border-radius:6px;padding:2px 9px;color:#fff}
-.st.done{background:var(--ok)}.st.ing{background:var(--ing)}.st.start{background:var(--start)}
-.issue p{color:var(--sub);font-size:15px;margin-top:4px}
-.panel[hidden]{display:none}
-
-/* 5. 타임라인 */
-.timeline{list-style:none;border-left:3px solid var(--line);margin-left:8px}
-.timeline li{position:relative;padding:0 0 24px 24px}
-.timeline li:before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:#fff;border:4px solid var(--blue)}
-.timeline .m{font-weight:800;color:var(--blue)}
-.timeline .t{font-weight:700}
-.timeline .d{color:var(--sub);font-size:15px}
-
-/* 6. 언론 */
-.news{display:grid;gap:12px}
-@media(min-width:760px){.news{grid-template-columns:repeat(3,1fr)}}
-.card{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;transition:border-color .2s}
-.card:hover{border-color:var(--sky)}
-.card .src{font-size:13px;font-weight:700;color:var(--blue)}
-.card .h{font-weight:700;margin:6px 0;line-height:1.5}
-.card .dt{font-size:13px;color:var(--sub)}
-
-/* 7. 소개 */
-.profile{display:grid;gap:22px;align-items:center}
-@media(min-width:760px){.profile{grid-template-columns:220px 1fr}}
-.profile .pic{width:180px;aspect-ratio:1;border-radius:50%;background:var(--pale);border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--sub);text-align:center;justify-self:center}
-.career{list-style:none;display:grid;gap:8px}
-.career li{padding-left:22px;position:relative}
-.career li:before{content:"";position:absolute;left:0;top:11px;width:10px;height:10px;border-radius:3px;background:var(--sky)}
-
-/* 8. 의견 */
-.contact{background:linear-gradient(160deg,var(--blue),var(--navy));color:#fff;border-radius:20px;padding:36px 28px;text-align:center}
-.contact h2{color:#fff}
-.contact p{opacity:.9}
-.contact .btns{justify-content:center}
-footer{padding:32px 0 48px;color:var(--sub);font-size:14px;text-align:center;line-height:1.8}
-
-.stat .small{display:block;font-size:13px;color:var(--sub);margin-top:6px;line-height:1.4}
-.legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:20px;background:var(--pale2);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
-.legend .lg-title{font-weight:700;font-size:14px;color:var(--navy);margin-right:6px}
-.legend .arrow{color:var(--sub);font-size:13px}
-.st.s1{background:#8A94A8}.st.s2{background:#60A5FA}.st.s3{background:#3B82F6}.st.s4{background:#2563EB}.st.s5{background:#1D4ED8}.st.s6{background:#0E9F6E}
-.policy{display:grid;gap:12px}
-@media(min-width:760px){.policy{grid-template-columns:repeat(2,1fr)}}
-.pcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
-.pcard .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.pcard h4{font-size:17px;color:var(--navy)}
-.pcard p{color:var(--sub);font-size:15px;margin-top:6px}
-.cols{display:grid;gap:8px 28px}
-@media(min-width:760px){.cols{grid-template-columns:1fr 1fr}}
-h4.sub{font-size:15px;color:var(--blue);margin:14px 0 8px}
-</style>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
 
@@ -151,219 +24,112 @@ h4.sub{font-size:15px;color:var(--blue);margin:14px 0 8px}
 <nav aria-label="바로가기">
   <div class="wrap">
     <span class="name">송재영 의정기록관</span>
-    <a href="#glance">한눈에</a>
-    <a href="#agenda">핵심 의제</a>
-    <a href="#town">우리 동네</a>
-    <a href="#policy">정책 제안</a>
-    <a href="#record">분기별 기록</a>
-    <a href="#media">영상·언론</a>
+    <a href="#reports">분기별 의정보고</a>
     <a href="#about">소개</a>
     <a href="#contact">의견 보내기</a>
   </div>
 </nav>
 
-<!-- 1. 첫 화면 -->
 <header class="hero">
   <div class="wrap">
     <div>
-      <span class="badge">2026년 3·4분기 의정보고 · 7월 ~ 12월</span>
-      <h1>주민의 목소리를 정책으로,<br>과정과 결과를<br>기록하겠습니다</h1>
+      <span class="badge">분기별 의정보고 · 석 달에 한 번 보고드립니다</span>
+      <h1>다음 세대를 준비하는<br>도의원이 되겠습니다</h1>
       <p class="lead">전북특별자치도의회 의원 <strong>송재영</strong></p>
       <p class="meta">삼천1·2·3동 / 효자1동 (전주 제5선거구) · 기획행정위원회</p>
       <div class="btns">
-        <a class="btn primary" href="#glance">의정활동 보기</a>
+        <a class="btn primary" href="#reports">의정보고 보기</a>
         <a class="btn ghost" href="#contact">의견 보내기</a>
       </div>
     </div>
-    <div class="photo">의원 사진<br>(세로 4:5, 의원실 제공)</div>
+    <div class="photo"><img src="{{ '/images/profile.jpg' | relative_url }}" alt="송재영 의원" style="width:100%;height:100%;object-fit:cover;border-radius:18px" onerror="this.replaceWith(document.createTextNode('의원 사진 (images/profile.jpg)'))"></div>
   </div>
 </header>
 
 <main>
 
-<!-- 2. 한눈에 -->
-<section id="glance">
+<!-- 분기별 의정보고 목록 (자동) -->
+{% assign list = site.reports | sort: "date" | reverse %}
+<section id="reports" class="alt">
   <div class="wrap">
-    <p class="eyebrow">한눈에 보는 의정활동</p>
-    <h2>검토한 것은 검토로,<br>이룬 것은 이룬 것으로 적습니다</h2>
-    <p class="desc">확인되지 않은 활동일·제출·발의·시행 실적은 적지 않았습니다. 확인되는 대로 분기마다 채워 갑니다.</p>
-    <div class="stats">
-      <div class="stat"><div class="num">5<small>건</small></div><div class="lbl">정책 과제 검토·준비</div><span class="small">모악산·소상공인·재정·보육·의회</span></div>
-      <div class="stat"><div class="num">2<small>곳</small></div><div class="lbl">의원 연구단체</div><span class="small">공공기관지역상생연구회 외</span></div>
-      <div class="stat"><div class="num">1<small>회</small></div><div class="lbl">정책 세미나 주재</div><span class="small">2026. 11. 30.</span></div>
-      <div class="stat"><div class="num">2<small>호</small></div><div class="lbl">분기별 의정보고</div><span class="small">3분기 창간호 · 4분기 작성 중</span></div>
-    </div>
-    <div class="legend">
-      <span class="lg-title">진행 단계</span>
-      <span class="st s1">검토</span><span class="arrow">→</span>
-      <span class="st s2">준비</span><span class="arrow">→</span>
-      <span class="st s3">제출</span><span class="arrow">→</span>
-      <span class="st s4">발의</span><span class="arrow">→</span>
-      <span class="st s5">의결</span><span class="arrow">→</span>
-      <span class="st s6">시행</span>
-    </div>
-  </div>
-</section>
+    <p class="eyebrow">분기별 의정보고</p>
+    <h2>분기마다 한 번,<br>차곡차곡 보고드립니다</h2>
+    <p class="desc">제목을 누르면 그 분기의 의정보고서를 보실 수 있습니다.</p>
 
-<!-- 3. 핵심 의제 -->
-<section id="agenda" class="alt">
-  <div class="wrap">
-    <p class="eyebrow">핵심 의제</p>
-    <h2>공공기관 2차 이전,<br>유치를 넘어 전북의 성장동력으로</h2>
-    <p class="desc">공공기관지역상생연구회 대표위원으로서 기관 유치가 지역기업·일자리·인재 정착으로 이어지는 길을 연구하고 있습니다.</p>
-    <div class="flow">
-      <div class="step">
-        <span class="tag">문제의식</span>
-        <h3>숫자보다 효과</h3>
-        <ul>
-          <li>기관 수·유치 규모를 넘어 지역기업 성장, 일자리, 인재 정착으로 이어지는지 점검</li>
-          <li>교통·주거·교육 등 정주여건과 도내 시·군 파급효과 검토</li>
-        </ul>
+    {% if list.size > 0 %}
+    {% assign latest = list.first %}
+    <a class="latest" href="{{ latest.url | relative_url }}">
+      <div class="cover">
+        <span class="new">최신호</span>
+        <div class="q">{{ latest.title | remove: " 의정보고" }}</div>
+        <div class="p">{{ latest.period }}</div>
       </div>
-      <div class="step">
-        <span class="tag">한 일</span>
-        <h3>사례 연구와 세미나</h3>
-        <ul>
-          <li>부산 지역 이전공공기관 방문 사례와 정책적 시사점 발제자료 정리</li>
-          <li>2026. 11. 30. 「전북지역 공공기관 2차 이전 대응 상생전략 세미나」 주재</li>
-        </ul>
+      <div class="body">
+        <div class="issue-no">{{ latest.issue }} · {{ latest.date | date: "%Y. %-m. %-d." }} 발행</div>
+        <h3>{{ latest.title }}</h3>
+        <p>{{ latest.summary }}</p>
+        <span class="go">의정보고서 보기 →</span>
       </div>
-      <div class="step">
-        <span class="tag">다음 단계</span>
-        <h3>전북형 상생 협력체계</h3>
-        <ul>
-          <li>이전기관 기능과 지역 주력산업·대학·연구기관의 연계 강화</li>
-          <li>이전 효과를 도내 14개 시·군으로 확산</li>
-          <li><span class="ph">방문일·연구용역 추진 상황 (확인 후 추가)</span></li>
-        </ul>
-      </div>
-    </div>
-    <div class="quote">“공공기관 유치는 지역발전의 출발점이지 최종 목적이 아닙니다.”
-      <span>— 2026. 11. 30. 세미나 발언 중 (언론 보도 인용)</span></div>
+    </a>
+
+    <h3 class="prev-title">이전 의정보고</h3>
+    {% if list.size > 1 %}
+    <ul class="reports">
+      {% for r in list offset: 1 %}
+      <li><a href="{{ r.url | relative_url }}">
+        <span class="rq">{{ r.issue }}</span>
+        <span class="rt">{{ r.title }}<span class="rs">{{ r.period }} · {{ r.summary }}</span></span>
+        <span class="arrow">›</span>
+      </a></li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">아직 지난 호가 없습니다. 다음 분기 의정보고가 나오면 지난 호가 여기에 차례로 쌓입니다.</p>
+    {% endif %}
+    {% else %}
+    <p class="empty">첫 의정보고를 준비하고 있습니다.</p>
+    {% endif %}
   </div>
 </section>
 
-<!-- 4. 우리 동네 -->
-<section id="town">
-  <div class="wrap">
-    <p class="eyebrow">우리 동네 이야기</p>
-    <h2>삼천동과 효자1동,<br>생활 가까이에서 살핍니다</h2>
-    <p class="desc">동네별 과제와 진행 단계입니다.</p>
-    <div class="tabs" role="tablist">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="p-samcheon" id="t-samcheon">삼천1·2·3동</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="p-hyoja" id="t-hyoja">효자1동</button>
-    </div>
-    <div class="town">
-      <div class="map" aria-hidden="true">
-        <svg viewBox="0 0 320 240">
-          <rect width="320" height="240" rx="12" fill="#F5F8FE"/>
-          <path d="M20 190 C80 150 120 200 170 160 S260 120 300 140" fill="none" stroke="#93C5FD" stroke-width="10" stroke-linecap="round"/>
-          <text x="210" y="168" font-size="12" fill="#3B82F6" font-family="Pretendard,sans-serif">삼천천</text>
-          <path d="M30 60 L80 25 L120 55 Z" fill="#C7D7F5"/>
-          <text x="52" y="78" font-size="12" fill="#4A5873" font-family="Pretendard,sans-serif">모악산 방향</text>
-          <g id="pins-samcheon">
-            <circle cx="78" cy="42" r="11" fill="#1D4ED8"/><text x="78" y="47" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">1</text>
-            <circle cx="150" cy="120" r="11" fill="#1D4ED8"/><text x="150" y="125" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">2</text>
-          </g>
-          <g id="pins-hyoja" style="display:none">
-            <circle cx="230" cy="80" r="11" fill="#1D4ED8"/><text x="230" y="85" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">1</text>
-          </g>
-          <text x="300" y="228" text-anchor="end" font-size="11" fill="#8A94A8" font-family="Pretendard,sans-serif">약도 예시 · 실제 지도로 교체</text>
-        </svg>
-      </div>
-      <div>
-        <div class="panel issues" id="p-samcheon" role="tabpanel" aria-labelledby="t-samcheon">
-          <div class="issue"><div class="top"><h4>1. 모악산 정상을 도민의 품으로</h4><span class="st s2">준비</span></div><p>방송의 공공성을 지키면서 정상부를 복원할 수 있는지 살피는 과제입니다. 현황조사 → 전문 종합연구 → 관계기관 협의를 제안하는 발언문을 준비했습니다.</p></div>
-          <div class="issue"><div class="top"><h4>2. <span class="ph">동네 현안 (의원실 작성)</span></h4><span class="st s1">검토</span></div><p><span class="ph">무엇을 살폈고 다음에 무엇을 하는지 두 줄</span></p></div>
-        </div>
-        <div class="panel issues" id="p-hyoja" role="tabpanel" aria-labelledby="t-hyoja" hidden>
-          <div class="issue"><div class="top"><h4>1. <span class="ph">효자1동 현안 (의원실 작성)</span></h4><span class="st s1">검토</span></div><p><span class="ph">무엇을 살폈고 다음에 무엇을 하는지 두 줄</span></p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 5. 정책 제안 -->
-<section id="policy" class="alt">
-  <div class="wrap">
-    <p class="eyebrow">생활 속 정책 제안</p>
-    <h2>기획행정위원회에서 살핀 과제들</h2>
-    <p class="desc">지금은 검토·준비 단계입니다. 제출·발의·답변이 확인되면 단계를 바꿔 표시합니다.</p>
-    <div class="policy">
-      <div class="pcard"><div class="top"><h4>소상공인 출산·육아 영업공백 지원</h4><span class="st s2">준비</span></div><p>출산·육아로 가게를 쉬어야 하는 소상공인의 부담을 줄이도록 기존 제도의 사각지대를 살피고, 지원방식 비교와 조례 개정 방향, 서면질의안을 준비했습니다.</p></div>
-      <div class="pcard"><div class="top"><h4>시·군 재정건전성</h4><span class="st s1">검토</span></div><p>시내버스 운영지원, 폐기물 처리 등 재정 부담 요인을 살피며 도 차원의 사전 점검과 시·군 협업 방안을 검토했습니다.</p></div>
-      <div class="pcard"><div class="top"><h4>어린이집 보육환경</h4><span class="st s1">검토</span></div><p>보육교사의 담당 영유아 수와 업무 부담에 관한 민원을 바탕으로 담당기관과 제도를 살폈습니다.</p></div>
-      <div class="pcard"><div class="top"><h4>의회의 입법·정책지원 역량</h4><span class="st s1">검토</span></div><p>의회의 업무분장과 입법·정책지원 기능을 다른 광역의회 사례와 비교해 개선 방향을 검토했습니다.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 6. 분기별 기록 -->
-<section id="record">
-  <div class="wrap">
-    <p class="eyebrow">분기별 기록</p>
-    <h2>분기마다 차곡차곡 보고드립니다</h2>
-    <p class="desc">공식 회의일·발언일은 도의회 회의록으로 확인한 뒤 추가합니다.</p>
-    <ol class="timeline">
-      <li><div class="m">2026년 3분기 · 7~9월</div><div class="t">창간호 — 정책 검토 중심</div><div class="d">모악산 정상 복원 발언문, 소상공인 출산·육아 지원, 시·군 재정건전성, 보육환경, 의회 운영 개선 검토. 전북미래성장포럼 연구과제 준비.</div></li>
-      <li><div class="m">2026년 4분기 · 10~12월</div><div class="t">공공기관 2차 이전과 지역상생</div><div class="d">부산 이전공공기관 사례 발제자료 정리, 11월 30일 상생전략 세미나 주재. 소상공인 지원 후속 상황 정리 중.</div></li>
-      <li><div class="m">분기 마감 때 보완</div><div class="t"><span class="ph">회의록 기반 활동일 · 서면질의 회신 · 조례 진행 상황</span></div><div class="d"><span class="ph">의원실 확인 후 추가</span></div></li>
-    </ol>
-  </div>
-</section>
-
-<!-- 7. 영상·언론 -->
-<section id="media" class="alt">
-  <div class="wrap">
-    <p class="eyebrow">영상 · 언론</p>
-    <h2>영상과 기사로 보는 송재영</h2>
-    <p class="desc">제목을 누르면 원문으로 이동합니다.</p>
-    <div class="news">
-      <a class="card" href="https://www.youtube.com/@%EC%84%A4%EB%A0%98%EC%A0%84%EB%8F%84%EC%82%AC%EC%86%A1%EC%9E%AC%EC%98%81" target="_blank" rel="noopener"><div class="src">유튜브</div><div class="h">설렘전도사 송재영 채널</div><div class="dt">영상 바로가기</div></a>
-      <a class="card" href="http://www.domin.co.kr/news/articleView.html?idxno=1577539" target="_blank" rel="noopener"><div class="src">전북도민일보</div><div class="h">송재영 전북도의원, 공공기관 2차 이전 대응 및 전북형 상생전략 모색</div><div class="dt">2026. 12. 1.</div></a>
-      <a class="card" href="https://www.jungbunews.com/news/articleView.html?idxno=2825599" target="_blank" rel="noopener"><div class="src">중부뉴스통신</div><div class="h">공공기관 2차 이전 대응 및 전북형 상생전략 모색해야</div><div class="dt">2026. 12. 1.</div></a>
-    </div>
-  </div>
-</section>
-
-<!-- 8. 소개 -->
+<!-- 소개 -->
 <section id="about">
   <div class="wrap">
     <div class="profile">
-      <div class="pic">프로필 사진<br>(의원실 제공)</div>
+      <div class="pic"><img src="{{ '/images/profile.jpg' | relative_url }}" alt="송재영 의원" style="width:100%;height:100%;object-fit:cover;border-radius:50%" onerror="this.replaceWith(document.createTextNode('프로필 사진'))"></div>
       <div>
-        <p class="eyebrow">송재영을 소개합니다</p>
+        <p class="eyebrow">의원 소개</p>
         <h2>송재영</h2>
-        <p class="desc">공직 경험과 법학 전공을 바탕으로 주민의 말씀을 듣고 정책 대안을 찾겠습니다.</p>
+        <p class="desc">전북특별자치도의회 의원 · 삼천1·2·3동 / 효자1동 (전주시 제5선거구)</p>
         <div class="cols">
-          <div>
-            <h4 class="sub">학력</h4>
-            <ul class="career">
-              <li>전북 전주 출생 · 완산초, 덕진중, 전주고</li>
-              <li>전북대 법대 졸업</li>
-              <li>원광대 대학원 경찰행정학과 졸업</li>
-            </ul>
-            <h4 class="sub">수상</h4>
-            <ul class="career">
-              <li>홍조근정훈장</li>
-              <li>국무총리표창</li>
-            </ul>
-          </div>
           <div>
             <h4 class="sub">주요 경력</h4>
             <ul class="career">
-              <li>전북특별자치도의회 의원 (기획행정위원회)</li>
-              <li>공공기관지역상생연구회 대표위원</li>
-              <li>전 대검찰청 검찰수사서기관</li>
+              <li>전북특별자치도의회 의원</li>
+              <li>기획행정위원회 위원</li>
+              <li>민주평화통일자문회의 자문위원</li>
+              <li>한국피해자학회 정회원</li>
               <li>전 우석대학교 겸임조교수</li>
-              <li>전 선거연수원 선거정치교육 강사</li>
+              <li>전 대검찰청 검찰수사서기관</li>
+              <li>전 전북특별자치도 공공디자인진흥위원</li>
               <li>전 전북특별자치도교육청 시민감사관</li>
+              <li>전 전북인재개발원 특사경 외래강사</li>
+              <li>전 전북문화관광재단 인생나눔교실 멘토</li>
               <li>전 삼천3동 주민참여예산위원장</li>
+              <li>전 해성고등학교 운영위원</li>
             </ul>
-            <h4 class="sub">저서</h4>
+          </div>
+          <div>
+            <h4 class="sub">학력·저서</h4>
             <ul class="career">
-              <li>『전주가 설레기 시작했다』 외 에세이·자기계발서·글쓰기 교재</li>
+              <li>완산초, 덕진중, 전주고</li>
+              <li>전북대, 원광대 대학원</li>
+              <li>브런치 작가, 글쓰기 강사</li>
+              <li>『전주가 설레기 시작했다』 등 4권 출간</li>
+            </ul>
+            <h4 class="sub">수상</h4>
+            <ul class="career">
+              <li>대한민국시도의회의장협의회 ‘우수의정대상’ (2026. 12.)</li>
             </ul>
           </div>
         </div>
@@ -372,7 +138,7 @@ h4.sub{font-size:15px;color:var(--blue);margin:14px 0 8px}
   </div>
 </section>
 
-<!-- 9. 의견 -->
+<!-- 의견 -->
 <section id="contact">
   <div class="wrap">
     <div class="contact">
@@ -380,7 +146,8 @@ h4.sub{font-size:15px;color:var(--blue);margin:14px 0 8px}
       <h2>우리 동네에 필요한 일을 알려 주세요</h2>
       <p>보내 주신 의견은 정책을 다듬는 데 쓰겠습니다.</p>
       <div class="btns">
-        <a class="btn primary" href="#"><span class="ph">전화 · 이메일 (게시 여부 확인 후)</span></a>
+        <a class="btn primary" href="tel:01036574632">전화 010-3657-4632</a>
+        <a class="btn primary" href="mailto:jysong586@gmail.com">이메일 보내기</a>
         <a class="btn ghost" href="https://www.facebook.com/profile.php?id=100061218404077" target="_blank" rel="noopener">페이스북</a>
         <a class="btn ghost" href="https://brunch.co.kr/magazine/jeonju-joy" target="_blank" rel="noopener">브런치</a>
       </div>
@@ -392,23 +159,9 @@ h4.sub{font-size:15px;color:var(--blue);margin:14px 0 8px}
 
 <footer>
   <div class="wrap">
-    발행: 전북특별자치도의회 의원 송재영 · 작성 기준일 <span class="ph">2026. 12. ○○.</span><br>
+    발행: 전북특별자치도의회 의원 송재영<br>
     이 페이지는 의정활동 보고를 위해 만들었습니다. 검토·준비 중인 과제는 그 단계로 표시하며, 확인된 활동만 성과로 적습니다.
   </div>
 </footer>
-
-<script>
-document.querySelectorAll('.tab').forEach(function(t){
-  t.addEventListener('click',function(){
-    document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected','false')});
-    t.setAttribute('aria-selected','true');
-    var sam = t.id==='t-samcheon';
-    document.getElementById('p-samcheon').hidden = !sam;
-    document.getElementById('p-hyoja').hidden = sam;
-    document.getElementById('pins-samcheon').style.display = sam?'':'none';
-    document.getElementById('pins-hyoja').style.display = sam?'none':'';
-  });
-});
-</script>
 </body>
 </html>
