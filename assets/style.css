@@ -225,3 +225,7 @@ h4.sub{font-size:15px;color:var(--blue);margin:14px 0 8px}
 .report td:first-child{min-width:8em}
 .report td:nth-child(2){min-width:6em;color:var(--sub)}
 @media print{.video{display:none}}
+
+/* 사진이 들어오면 빈 틀의 점선 테두리를 없앱니다 */
+.photo:has(img),.profile .pic:has(img){border:0;background:none;overflow:hidden}
+.photo img,.profile .pic img{display:block}
