@@ -1,0 +1,7 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://jysong.kr/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+{% for r in site.reports %}  <url><loc>https://jysong.kr{{ r.url }}</loc><lastmod>{{ r.date | date: "%Y-%m-%d" }}</lastmod><changefreq>monthly</changefreq></url>
+{% endfor %}</urlset>
